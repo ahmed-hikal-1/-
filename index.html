@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meneu Properties - معرض العقارات</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <h1>🏡 MENEU PROPERTIES</h1>
+    <p>شقتك اللي بتحلم بيها عندنا</p>
+    <div class="contact">📞 010xxxxxxx</div>
+  </header>
+
+  <div class="search-box">
+    <select id="typeFilter" onchange="filterProperties()">
+      <option value="all">كل الانواع</option>
+      <option value="sale">للبيع</option>
+      <option value="rent">للايجار</option>
+    </select>
+    <select id="cityFilter" onchange="filterProperties()">
+      <option value="all">كل المدن</option>
+      <option value="cairo">القاهرة</option>
+      <option value="alex">الاسكندرية</option>
+      <option value="giza">الجيزة</option>
+    </select>
+  </div>
+
+  <div class="container" id="properties-container">
+    <!-- العقارات هتتحط هنا بالـ JS -->
+  </div>
+
+  <footer class="footer">
+    <p>📍 الشرقيه | مواعيد العمل: 9 صباحا - 9 مساء</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
